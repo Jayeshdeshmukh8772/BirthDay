@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday My Love 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta property="og:image" content="https://bolt.new/static/og_default.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+  <body>
+    <!-- Cursor Following Bubu Dudu -->
+    <img src="GIFs/bubu-walking.gif" class="cursor-follow" id="cursorBubu" alt="Bubu walking">
+
+    <!-- Siya: word "Siya" travels through the pulse path + heart below -->
+    <div class="siya-heart-wrap" id="siyaHeartWrap">
+      <svg class="siya-pulse-svg" viewBox="0 0 200 52" aria-hidden="true">
+        <defs>
+          <path id="siyaPulsePath" d="M 0,26 L 35,26 L 42,14 L 50,26 L 58,8 L 66,26 L 100,26 L 108,18 L 116,26 L 134,26 L 142,20 L 150,26 L 200,26"/>
+        </defs>
+        <text class="siya-pulse-text">
+          <textPath href="#siyaPulsePath" startOffset="100%">Siya Siya Siya</textPath>
+        </text>
+      </svg>
+      <div class="siya-heart" id="siyaHeart">
+        <svg class="heart-svg" viewBox="0 0 52 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#ff6b8a"/>
+              <stop offset="100%" style="stop-color:#ff1493"/>
+            </linearGradient>
+            <filter id="heartGlow">
+              <feGaussianBlur stdDeviation="1.5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <path filter="url(#heartGlow)" fill="url(#heartGrad)" d="M26 42.5c-1.5-1.2-6.2-4.8-11.2-9.8C7.2 25.8 2 19.2 2 12.5 2 7 6 3 10.5 3c3.2 0 6.2 1.8 8 4.5 1.8-2.7 4.8-4.5 8-4.5C41 3 45 7 45 12.5c0 6.7-5.2 13.3-12.8 20.2-5 5-9.7 8.6-11.2 9.8z"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Section 0: Envelope only - click to open letter -->
+    <section class="love-letter-section" id="openingSection">
+      <div class="floating-hearts-bg"></div>
+      <div class="envelope-container" id="envelopeContainer">
+        <div class="envelope" id="envelope">
+          <div class="envelope-flap"></div>
+          <div class="envelope-body"></div>
+        </div>
+        <div class="letter" id="letter">
+          <div class="letter-content">
+            <p class="letter-text">For Reena Jayesh Deshmukh 💕</p>
+            <button class="open-heart-btn" id="openHeartBtn">Open My Heart 💕</button>
+          </div>
+        </div>
+      </div>
+      <p class="click-instruction">Click the envelope 💌</p>
+    </section>
+
+    <!-- Main Website Content -->
+    <div class="main-content" id="mainContent">
+
+      <!-- Section 1: Landing Page -->
+      <section class="hero-section">
+        <div class="floating-hearts"></div>
+        <img src="GIFs/bubu-dudu.webp" class="bubu-float bubu-1" alt="Bubu">
+        <img src="GIFs/ridingcute.webp" class="bubu-float bubu-2" alt="Dudu">
+        <img src="GIFs/kiss.gif" class="bubu-float bubu-3" alt="Bubu Love">
+        <img src="GIFs/sseeyall-bubu-dudu.webp" class="bubu-float bubu-4" alt="Bubu">
+        <img src="GIFs/dudu-eating-bubu-dudu-bubu.webp" class="bubu-float bubu-5" alt="Dudu">
+
+        <div class="hero-content">
+          <h1 class="hero-title">Happy Birthday My Love 💕</h1>
+          <button class="heart-button" id="heartButton">
+            <span class="heart-icon">❤️</span>
+          </button>
+          <p class="heart-message" id="heartMessage">My heart beats only for you.</p>
+        </div>
+      </section>
+
+      <!-- Section 2: Romantic Shayari -->
+      <section class="shayari-section">
+        <div class="sparkles"></div>
+        <img src="GIFs/dudu-hug-bubu-dudu-kiss.gif" class="bubu-side bubu-left" alt="Bubu">
+        <img src="GIFs/dudu-sleeping-bubu-awake.webp" class="bubu-side bubu-left-2" alt="Dudu">
+
+        <div class="shayari-container">
+          <div class="shayari-verse fade-in">
+            <p>तुम्हारे साथ खामोश भी रहूं तो बातें पूरी हो जाती हैं</p>
+            <p>तुम में, तुम से, तुम पर ही मेरी दुनिया पूरी हो जाती है!</p>
+            <img src="GIFs/bubu-dudu.webp" class="bubu-inline" alt="Bubu">
+          </div>
+
+          <div class="shayari-verse fade-in">
+            <p>तेरी धड़कन ही ज़िंदगी का किस्सा है मेरा,</p>
+            <p>तू ज़िंदगी का एक अहम हिस्सा है मेरा</p>
+            <p>मेरी मोहब्बत तुझसे सिर्फ लफ्जों की नहीं है</p>
+            <p>तेरी रूह से रूह तक का रिश्ता है मेरा</p>
+          </div>
+
+          <div class="shayari-verse fade-in">
+            <img src="GIFs/kiss.gif" class="bubu-inline" alt="Bubu">
+            <p>कितनी मोहब्बत है तुमसे यह कहना नहीं आता</p>
+            <p>बस इतना जानते है कि</p>
+            <p>तुम्हारे बिना हमें रहना नहीं आता</p>
+          </div>
+
+          <div class="shayari-verse fade-in">
+            <p>आप खुद नहीं जानती आप कितनी प्यारी हो</p>
+            <p>जान हो हमारी पर जान से प्यारी हो</p>
+            <p>दूरियों के होने से कोई फर्क नहीं पड़ता</p>
+            <p>आप कल भी हमारी थी और आज भी हमारी हो</p>
+            <img src="GIFs/bubu-bubu-dudu.webp" class="bubu-inline" alt="Bubu">
+          </div>
+
+          <div class="shayari-verse fade-in">
+            <p>कितना खूबसूरत चेहरा है तुम्हारा</p>
+            <p>ये दिल तो बस दीवाना है तुम्हारा</p>
+            <p>लोग कहते हैं चांद का टुकड़ा तुम्हें</p>
+            <p>पर मैं कहता हूं चांद भी टुकड़ा है तुम्हारा</p>
+          </div>
+
+          <div class="shayari-verse fade-in">
+            <p>सफर वहीं तक है जहां तक तुम हो</p>
+            <p>नजर वहीं तक है जहां तक तुम हो</p>
+            <p>हजारों फूल देखे हैं इस गुलशन में मगर</p>
+            <p>खुशबू वहीं तक है जहां तक तुम हो</p>
+            <img src="GIFs/dudu-hug-bubu-dudu-kiss.gif" class="bubu-inline" alt="Bubu">
+          </div>
+
+          <div class="shayari-end fade-in">
+            <h2>Happy Birthday My Love 💕 🥹</h2>
+            <img src="GIFs/bubu-dudu.webp" class="bubu-celebrate" alt="Bubu">
+          </div>
+        </div>
+
+        <img src="GIFs/bubu-bubu-dudu.webp" class="bubu-side bubu-right" alt="Dudu">
+        <img src="GIFs/bubududukiwi-twitter.webp" class="bubu-side bubu-right-2" alt="Bubu">
+      </section>
+
+      <!-- Section 3: I LOVE YOU - each letter from a GIF word -->
+      <section class="iloveyou-section">
+        <div class="floating-hearts"></div>
+        <img src="GIFs/kiss.gif" class="bubu-corner bubu-tl" alt="Bubu">
+        <img src="GIFs/bubu-dudu.webp" class="bubu-corner bubu-tr" alt="Dudu">
+        <img src="GIFs/twitter-cute.webp" class="bubu-corner bubu-tl-2" alt="Dudu">
+
+        <div class="iloveyou-container">
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/bubu-dudu.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">I</span><span class="word-meaning">mpressive</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/dudu-sleeping-bubu-awake.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">L</span><span class="word-meaning">ovely</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/ridingcute.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">O</span><span class="word-meaning">utstanding</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/dudu-hug-bubu-dudu-kiss.gif" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">V</span><span class="word-meaning">aluable</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/kiss.gif" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">E</span><span class="word-meaning">ndearing</span></div>
+          </div>
+          <div class="spacing"></div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/bubu-bubu-dudu.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">Y</span><span class="word-meaning">our</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/bubu-dudu-sseeyall.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">O</span><span class="word-meaning">ne</span></div>
+          </div>
+          <div class="letter-word letter-gif-card">
+            <img src="GIFs/bubududumassage.webp" class="letter-gif" alt="" />
+            <div class="letter-text"><span class="big-letter">U</span><span class="word-meaning">nique</span></div>
+          </div>
+        </div>
+
+        <img src="GIFs/dudu-hug-bubu-dudu-kiss.gif" class="bubu-corner bubu-bl" alt="Bubu">
+        <img src="GIFs/bubu-bubu-dudu.webp" class="bubu-corner bubu-br" alt="Dudu">
+        <img src="GIFs/dudu-bubu-camping-dudu.webp" class="bubu-corner bubu-br-2" alt="Camping">
+      </section>
+
+      <!-- Section 4: Our Moments Gallery (local photos) -->
+      <section class="gallery-section">
+        <h2 class="section-title">Our Moments Together</h2>
+        <img src="GIFs/bubu-dudu.webp" class="bubu-header" alt="Bubu Dudu">
+
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <img src="silhouettes/marinavoitik-couple-2705252_1920.jpg" class="gallery-img" alt="Our moment" />
+            <p class="gallery-caption">Our moment</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-couple-1853499_1920.jpg" class="gallery-img" alt="Forever with you" />
+            <p class="gallery-caption">Forever with you</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/win_huynh-couple-5028352_1920.jpg" class="gallery-img" alt="My safe place" />
+            <p class="gallery-caption">My safe place</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/alemcoksa-couple-6959509_1920.jpg" class="gallery-img" alt="Looking at you" />
+            <p class="gallery-caption">Will Go Out for Trekking...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/jupilu-sunset-7841811_1920.jpg" class="gallery-img" alt="Together forever" />
+            <p class="gallery-caption">On First Sunrise Date...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-asadphoto-1024967.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Will Go on Beach Date...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-cottonbro-3693914.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Colorful Day with you...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-cottonbro-4065137.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Work From Home together...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-didsss-2127522.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">I made my Heart, Your Heart is Reflected...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-jonathanborba-2950331.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Our Asthetic Bedroom Date...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-karola-g-5904056.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">We Solving Doubts Together...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-secret-garden-333350-931176.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Cute Bouquet for you...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/pexels-shvets-production-8036655.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">Scrolling Instagram together...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/kvnsbl-happy-valentines-day-7546731_1920.jpg" class="gallery-img" alt="" />
+            <p class="gallery-caption">We playing together...!</p>
+          </div>
+          <div class="gallery-card">
+            <img src="silhouettes/susan-lu4esm-hearts-5969186_1920.png" class="gallery-img" alt="" />
+            <p class="gallery-caption">Us Together...!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Night Sky Love Scene -->
+      <section class="night-sky-section">
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <div class="shooting-star"></div>
+        <div class="floating-hearts"></div>
+
+        <img src="GIFs/bubu-dudu.webp" class="bubu-sky bubu-sky-1" alt="Bubu">
+        <img src="GIFs/bubu-bubu-dudu.webp" class="bubu-sky bubu-sky-2" alt="Dudu">
+        <img src="GIFs/kiss.gif" class="bubu-sky bubu-sky-3" alt="Bubu">
+        <img src="GIFs/bubu-dudu-sseeyall.webp" class="bubu-sky bubu-sky-4" alt="See yall">
+
+        <div class="night-message">
+          <h2>You are the brightest star in my life. ✨</h2>
+        </div>
+      </section>
+
+      <!-- Section 6: Love Notes -->
+      <section class="love-notes-section">
+        <h2 class="section-title">Little Notes for You</h2>
+        <img src="GIFs/bubu-dudu.webp" class="bubu-header" alt="Bubu">
+
+        <div class="notes-grid">
+          <div class="note-card">
+            <img src="GIFs/kiss.gif" class="note-bubu" alt="Bubu">
+            <p>Wanna Kiss you...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/bubu-bubu-dudu.webp" class="note-bubu" alt="Dudu">
+            <p>Me staring at Uh...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/dudu-hug-bubu-dudu-kiss.gif" class="note-bubu" alt="Bubu">
+            <p>Hug uh so tight...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/bubu-dudu.webp" class="note-bubu" alt="Bubu">
+            <p>Drying hair with you...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/bubududumassage.webp" class="note-bubu" alt="Dudu">
+            <p>Will do ur massage...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/ridingcute.webp" class="note-bubu" alt="Bubu">
+            <p>We riding together...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/dudu-sleeping-bubu-awake.webp" class="note-bubu" alt="Dudu">
+            <p>Sleeping with you peacefully...! ❤️</p>
+          </div>
+          <div class="note-card">
+            <img src="GIFs/sseeyall-bubu-dudu.webp" class="note-bubu" alt="Bubu">
+            <p>Uh while naak me ungli...! ❤️</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Final Birthday Message -->
+      <section class="final-message-section">
+        <div class="sparkles"></div>
+        <div class="floating-hearts"></div>
+
+        <img src="GIFs/bubu-dudu.webp" class="bubu-celebrate-left" alt="Bubu">
+        <img src="GIFs/bubu-bubu-dudu.webp" class="bubu-celebrate-right" alt="Dudu">
+        <img src="GIFs/dudu-bubu-camping-dudu.webp" class="bubu-celebrate-left-2" alt="Camping">
+        <img src="GIFs/bubu-dudu-sseeyall (1).webp" class="bubu-celebrate-right-2" alt="See yall">
+
+        <div class="final-message">
+          <h1>Happy Birthday My Love 💕 🥹</h1>
+          <p>You are the most beautiful part of my life.</p>
+          <img src="GIFs/bubu-dudu.webp" class="bubu-final" alt="Bubu Dudu">
+        </div>
+      </section>
+
+      <!-- Section: Will you marry me? (side-by-side, mirror style) -->
+      <section class="proposal-section">
+        <div class="proposal-floating-gifs">
+          <img src="GIFs/kiss.gif" class="prop-float prop-1" alt="">
+          <img src="GIFs/bubu-dudu.webp" class="prop-float prop-2" alt="">
+          <img src="GIFs/bubu-bubu-dudu.webp" class="prop-float prop-3" alt="">
+        </div>
+        <div class="proposal-content proposal-stage-question" id="proposalStageQuestion">
+          <h2 class="proposal-title">Will you marry me?</h2>
+          <div class="proposal-couple">
+            <div class="proposal-boy">
+              <img src="GIFs/bubu-dudu-wedding1.webp" class="proposal-img proposal-img-boy" alt="Bubu asking" />
+              <p class="proposal-speech">Will you marry me? 💍</p>
+            </div>
+            <div class="proposal-girl">
+              <p class="proposal-choice-label">Siya, will you say...</p>
+              <div class="proposal-buttons">
+                <button class="proposal-btn proposal-btn-yes" id="proposalYes">Yes! 💕</button>
+                <button class="proposal-btn proposal-btn-no" id="proposalNo">No</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proposal-content proposal-stage-yes proposal-hidden" id="proposalStageYes">
+          <h2 class="proposal-title proposal-title-celebration">She said Yes! 💒💕</h2>
+          <img src="GIFs/bubu-dudu-wedding2.webp" class="proposal-celebration-img" alt="Dudu celebrating" />
+          <p class="proposal-celebration-text">My heart beats only for you. Forever. ❤️</p>
+          <div class="proposal-hearts-beat"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Heart Explosion Container -->
+    <div id="heartExplosion"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
